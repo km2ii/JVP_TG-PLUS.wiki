@@ -10,7 +10,7 @@ As a mod, it cannot work alone from JVP.
 | ↓ | TG-Plus| super-resolution, denoise, veai/tvai, other mplus tasks|
 | ↓ | Javplayer | image synthesis, encoding and output|.
 
-#### TG-Plus features.
+# TG-Plus features.
 ___
 1. Customizable mplus process tasks with denoise, downscale functionality.<br>
 1. Provides more base models, e.g. TG-8X, bvpp-8x, tecogan-da<br>
