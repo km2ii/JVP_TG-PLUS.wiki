@@ -45,7 +45,7 @@ Note that the file directories for tvai and veai are first configured correctly,
 ![](images/call_tvai.png)
 
 # Difference between VEAI and TVAI
-veai will pop up the gui interface, which shows a more visually appealing comparison screen and can be terminated at any time for easy debugging.
+veai will pop up the gui interface, which shows a more visually appealing comparison screen and can be terminated at any time for easy debugging.<br>
 tvai has a richer selection of models, tvai adds motion_deblur model thm, tvai uses ffmpeg calls, does not open the gui interface, processing speed is faster.
 ![](images/call_veai.png)
 
