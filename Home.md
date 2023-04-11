@@ -1,7 +1,7 @@
 # Welcome to the JVP_TG-PLUS wiki!
 ![](https://raw.githubusercontent.com/wiki/km2ii/JVP_TG-PLUS/images/TG-PLUS.png)
 
-TG-Plus was started in 2020 by kmkii (km2ii). It is an enhanced mod for javplayer, enhances the effect after removing the mosaic.<br>
+TG-Plus was started in 2020 by kmkii (km2ii). It is an enhanced mod for javplayer, enhances the effect after removing the mosaic.
 The mod was initially communicated mainly within the discord community, and a github project was created during the Javplayer downtime, with more features for hobbyists.<br>
 As a mod, it cannot work alone from JVP. 
 | order | worker | task|
