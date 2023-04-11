@@ -19,9 +19,9 @@ After the configuration is complete, config.ini will be generated in the JavPlay
 ![](images/config_ini.png)
 
 # How to call TG-PLUS correctly.
-As official mode, select the time period to be processed and click RECORD to start processing.
-Note, mixing with the official SRA mode may cause unexpected errors.
-Make sure the record option selects tgmain and none, use configtools to configure mPlus process.
+As official mode, select the time period to be processed and click RECORD to start processing.<br>
+Note, mixing with the official SRA mode may cause unexpected errors.<br>
+**Make sure the record option selects tgmain and none, use configtools to configure mPlus process.**<br>
 ![](images/TG-PLUS_mode.png)
 
 # DeNoise function
