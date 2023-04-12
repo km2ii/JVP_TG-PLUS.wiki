@@ -49,3 +49,27 @@ veai will pop up the gui interface, which shows a more visually appealing compar
 tvai has a richer selection of models, tvai adds motion_deblur model thm, tvai uses ffmpeg calls, does not open the gui interface, processing speed is faster.
 ![](images/call_veai.png)
 
+# The difference between TG-PLUS BVPP and official SR-BVPP.
+
+1. The calling method is different.<br>
+official sr-bvpp: <br>
+enable sr-bvpp and start record.<br>
+![](images/sr-bvpp.png)
+TG-PLUS bbvpp: <br>
+enable tgmain, then configure it through ConfigTools and start record.<br>
+![](images/bvpp.png)
+Here the mPlus process task will be executed, ignoring the model settings in the main JVP interface, as shown in the figure below.
+![](images/mplus_bvpp.png)
+2. The difference between the TG-Plus model and the official model.<br>
+The st model is converted from the official model without any difference. <br>
+Refer to the following table:
+
+| official sr-bvpp | TG-PLUS bbvpp| memo |
+| :-----| :---- |:---- |
+| af_85000| basicVSR-pp-af_85000|  |
+| st_80000| basicVSR-pp-st_80000|  |
+| st_165000| basicVSR-pp-st_165000|  |
+| -| basicVSR-pp-4x-std|  New|
+|- | basicVSR-pp-8x-std|  New|
+|- | basicVSR-pp-8x-std-ep1|  New|
+|- | basicVSR-pp-8x-std-ep2|  New|
