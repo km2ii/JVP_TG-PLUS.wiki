@@ -22,7 +22,7 @@ The SuperResolution effect of the 8X model is very obvious and can use Simplifie
 Basic process: 8X(DA)-(DE)(DS)-(TVAI/VEAI)-(UE)<br>
 For some flicker and abnormal noise types, the basic process is: AF-DS-8X-DE(DS)-(TVAI/VEAI) -(UE)<br>
 1. Others references:<br>
-DA-DS-8X-(DE)-(TVAI/VEAI)-(UE)
+DA-DS-8X-(DE)-(TVAI/VEAI)-(UE)<br>
 8X-DS-8X<br>
 
 |Short| Model/Func|
