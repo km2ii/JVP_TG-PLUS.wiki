@@ -57,9 +57,9 @@ enable sr-bvpp and start record.<br>
 ![](images/sr-bvpp.png)
 TG-PLUS bbvpp: <br>
 enable tgmain, then configure it through ConfigTools and start record.<br>
-![](images/bvpp.png)
+![](images/bvpp.png)<br>
 Here the mPlus process task will be executed, ignoring the model settings in the main JVP interface, as shown in the figure below.
-![](images/mplus_bvpp.png)
+![](images/mplus_bvpp.png)<br>
 2. The difference between the TG-Plus model and the official model.<br>
 The st model is converted from the official model without any difference. <br>
 Refer to the following table:
