@@ -52,11 +52,9 @@ tvai has a richer selection of models, tvai adds motion_deblur model thm, tvai u
 # The difference between TG-PLUS BVPP and official SR-BVPP.
 
 1. The calling method is different.<br>
-official sr-bvpp: <br>
-enable sr-bvpp and start record.<br>
-![](images/sr-bvpp.png)
-TG-PLUS bbvpp: <br>
-enable tgmain, then configure it through ConfigTools and start record.<br>
+official sr-bvpp: **enable sr-bvpp** and start record.<br>
+![](images/sr-bvpp.png)<br>
+TG-PLUS bbvpp: **enable tgmain**, then configure it through ConfigTools and start record.<br>
 ![](images/bvpp.png)<br>
 Here the mPlus process task will be executed, ignoring the model settings in the main JVP interface, as shown in the figure below.
 ![](images/mplus_bvpp.png)<br>
