@@ -27,19 +27,19 @@ Note, mixing with the official SRA mode may cause unexpected errors.<br>
 # DeNoise function
 ___
 With the super-resolution model, the image is enlarged while noise is introduced, causing flicker. 
-Denoise makes the image cleaner, but will reduce the sharpness of the image and at the same time may produce distortion, making the images look unnatural.
+Denoise makes the image cleaner, but will reduce the sharpness of the image and at the same time may produce distortion, making the images look unnatural.<br>
 Three noise reduction plug-ins are provided here, and high, medium and low intensity are reasonably selected according to the noise situation.
 ![](images/denoise_func.png)
 
 # What does the downscale do?
-Using downscale function can reduce the running time of secondary enhancement state and avoid insufficient video memory error.
+Using downscale function can reduce the running time of secondary enhancement state and avoid insufficient video memory error.<br>
 Together with the secondary enhancement model, downscale has the effect of increasing the realism of the image and suppressing flicker.
 
 # The Role of VEAI and TVAI
 VEAI and TVAI have rich models that enhance image details and suppress noise and flicker introduced by the base model and secondary enhancement models.
 
 # How to use VEAI and TVAI
-Configure the process task veai/tvai via ConfigTools.
+Configure the process task veai/tvai via ConfigTools.<br>
 Note that the file directories for tvai and veai are first configured correctly, and for tvai you need to ensure that system variables are configured.
 
 ![](images/call_tvai.png)
